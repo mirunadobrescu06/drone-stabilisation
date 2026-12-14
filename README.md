@@ -29,7 +29,7 @@ Values used: P = 0.08, I = 0.02, D = 0.028
 **Case 1: no controller.** The drone keeps tilting further after the gust and never recovers.
 ![No controller](drone_nocontroller.png)
 
-**Case 2: PID controller.** The drone tilts by about [X]° and returns to level within about [Y] seconds.
+**Case 2: PID controller.** The drone tilts by about 7° and returns to level within about 12 seconds.
 ![With PID controller](drone_controller.png)
 
 ## Effect of each part of the controller
